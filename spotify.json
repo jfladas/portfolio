@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "ZOOM ZOOM",
-        "artist": "aespa",
-        "link": "https://open.spotify.com/track/3DZwsHxTYjCcMUTcSkATPl",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273a6b9b885d7992972df641a8e"
+        "name": "Blue Blood",
+        "artist": "IVE",
+        "link": "https://open.spotify.com/track/2avdbiswb0d5AFmyyz68xP",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b27325ef3cec1eceefd4db2f91c8"
     }
 }
