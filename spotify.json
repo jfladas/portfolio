@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Kick It",
-        "artist": "NCT 127",
-        "link": "https://open.spotify.com/track/3ZtATjifj77MvRJbJQYJIt",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b27307e81e8a9ec02ba1a2c5d7dd"
+        "name": "PINKY UP - Techno Remix",
+        "artist": "KATSEYE",
+        "link": "https://open.spotify.com/track/6wrGauVZdGnOVcEkNJaDN6",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b27302ca636dde0ccf699a4a14c2"
     }
 }
