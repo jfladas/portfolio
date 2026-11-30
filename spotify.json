@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "깨어 (Are You Alive)",
-        "artist": "tripleS",
-        "link": "https://open.spotify.com/track/0hRr7x68aApt0TX1AIAA9W",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2738f233fd369e5a47b637d00c6"
+        "name": "Angel Bite",
+        "artist": "TOMORROW X TOGETHER",
+        "link": "https://open.spotify.com/track/62pmQMfcm1leFyeKRfSaDq",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2737bd5372d3fd63e9f523113a4"
     }
 }
