@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Hootie Frutti",
-        "artist": "KATSEYE",
-        "link": "https://open.spotify.com/track/3NxXZVLBdHsNMOaTvBaF3b",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273afd4b9af9abd97c746ba6d74"
+        "name": "Pang Pang Pang",
+        "artist": "Kyary Pamyu Pamyu",
+        "link": "https://open.spotify.com/track/17upXStU80To2HOMpCdn8t",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273c3071acf17709f8759e63f84"
     }
 }
