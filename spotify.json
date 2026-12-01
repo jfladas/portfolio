@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Saturday Drip",
-        "artist": "NCT DREAM",
-        "link": "https://open.spotify.com/track/2ohOA4P55RsoU1bOanNGyB",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273c013775f357bb9ad1eb9e1a7"
+        "name": "Fuck Mon Ordinateur",
+        "artist": "Ninajirachi",
+        "link": "https://open.spotify.com/track/7DDE6R3nD189ibM1b4TPia",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2733ed8a50e82433fd3a853efb6"
     }
 }
