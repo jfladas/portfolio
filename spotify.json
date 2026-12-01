@@ -1,9 +1,9 @@
 {
-    "status": "online",
+    "status": "offline",
     "item": {
-        "name": "Devil's Advocate",
-        "artist": "The Neighbourhood",
-        "link": "https://open.spotify.com/track/4XfI7M5gLwEY84gYiH4RDD",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2735aa30ba7fff59083baccc773"
+        "name": "Cherry Cola",
+        "artist": "Kuwada",
+        "link": "https://open.spotify.com/track/44uCMdE6RWnkOFYTtbmUUc",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b27352a6eabad98cde4e6e317b9c"
     }
 }
