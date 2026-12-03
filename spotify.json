@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Classic",
-        "artist": "IVE",
-        "link": "https://open.spotify.com/track/6jSnUhuqsXWsmlTxvRDzl3",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2733415d4fdecbaaa74ddd93acf"
+        "name": "Can’t Slow Me, No",
+        "artist": "YEJI",
+        "link": "https://open.spotify.com/track/7JAEbB0pbKm0YBaMWQ0p0A",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b27338d7a50443e2a6043d6da247"
     }
 }
