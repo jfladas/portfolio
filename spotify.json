@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "FLIP THE FRAME",
-        "artist": "CRAVITY",
-        "link": "https://open.spotify.com/track/1mRNAqRlxYucxB9OSk3njp",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273498aac8e9100e59a99b03460"
+        "name": "UP",
+        "artist": "CLASSy",
+        "link": "https://open.spotify.com/track/73BnhWC78IZFhTHZnwKNl6",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273639990dbf505ec3120990389"
     }
 }
