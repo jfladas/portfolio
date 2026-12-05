@@ -1,11 +1,15 @@
 {
-  "checked": "2026-12-05T12:20:44.230Z",
-  "status": "offline",
-  "game": null,
+  "checked": "2026-12-05T12:35:50.320Z",
+  "status": "playing",
+  "game": {
+    "name": "Mario Kart World",
+    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/973f4f7dcce244589e21d8ec7980ed2e_1024",
+    "link": "https://ec.nintendo.com/apps/0400c3f00006e000/CH?lang=en-US&acdIndex=0"
+  },
   "lastPlayed": {
     "name": "Mario Kart World",
-    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/80d69094899f494c86a8b6a35c3d63ef_1024",
-    "link": "https://ec.nintendo.com/apps/0400c3f00006e000/CH?acdIndex=0",
-    "at": "2026-11-25T12:25:37.083Z"
+    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/973f4f7dcce244589e21d8ec7980ed2e_1024",
+    "link": "https://ec.nintendo.com/apps/0400c3f00006e000/CH?lang=en-US&acdIndex=0",
+    "at": "2026-12-05T12:35:50.320Z"
   }
 }
