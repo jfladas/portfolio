@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "RESET",
-        "artist": "IVE",
-        "link": "https://open.spotify.com/track/4hoBqEeOJbrmakqA2Oe4xs",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b27326cc1062ed475f238d244141"
+        "name": "The Chase",
+        "artist": "Hearts2Hearts",
+        "link": "https://open.spotify.com/track/68UrZQUuO3O6eUiD226xHg",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273d346fc1102eb417305b5358b"
     }
 }
