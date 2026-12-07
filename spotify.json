@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Blessed-Cursed",
-        "artist": "ENHYPEN",
-        "link": "https://open.spotify.com/track/7ecbsiAQ6PNdiAq0hplVZo",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2731c1ea5bfa5680ac877acdd55"
+        "name": "Irony",
+        "artist": "LE SSERAFIM",
+        "link": "https://open.spotify.com/track/49CeyCugXaZV05J82ejVQh",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2733fba33983638fcf9704c965d"
     }
 }
