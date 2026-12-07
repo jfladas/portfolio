@@ -1,9 +1,9 @@
 {
-    "status": "online",
+    "status": "offline",
     "item": {
-        "name": "Switchblade (feat. Ty Dolla $ign)",
-        "artist": "aespa",
-        "link": "https://open.spotify.com/track/3KHbQsyerMst6uLw8JiAwu",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b27353ca3f7b64b26001a22ea1c3"
+        "name": "Hazy (Daisy)",
+        "artist": "ifeye",
+        "link": "https://open.spotify.com/track/2PBOyq9hBSuR6K5rQ8UTdP",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273a26f9da060dbad36aef77ffc"
     }
 }
