@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Air Force One",
-        "artist": "ODD EYE CIRCLE (ARTMS)",
-        "link": "https://open.spotify.com/track/7aOdnAhx1zWwtqAaXBOndI",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273f556fe5c4ed7ddbc654e12ee"
+        "name": "Cherish",
+        "artist": "IVE",
+        "link": "https://open.spotify.com/track/3cw6T3OEgqLiqEDLDQPSnE",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b27325ef3cec1eceefd4db2f91c8"
     }
 }
