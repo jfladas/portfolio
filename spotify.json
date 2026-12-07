@@ -1,9 +1,9 @@
 {
-    "status": "online",
+    "status": "offline",
     "item": {
-        "name": "Carat Cake",
-        "artist": "NCT DREAM",
-        "link": "https://open.spotify.com/track/6Sn6TP3fOxW9xxuir2A06k",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b27367c07f0becfe4e1f0163fa5c"
+        "name": "LEMONADE (feat. Becky G)",
+        "artist": "aespa",
+        "link": "https://open.spotify.com/track/02Q0SXOsk74oV4hesiL6JW",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273e19de393db31cdad2ce36b6c"
     }
 }
