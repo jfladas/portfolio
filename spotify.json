@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "The Chase",
-        "artist": "Hearts2Hearts",
-        "link": "https://open.spotify.com/track/68UrZQUuO3O6eUiD226xHg",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273d346fc1102eb417305b5358b"
+        "name": "ZUPERMAN",
+        "artist": "HUR+",
+        "link": "https://open.spotify.com/track/1yF87oKTGrBTYUYvTY2roj",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273d3c240b4c1b7e8239a74b7b1"
     }
 }
