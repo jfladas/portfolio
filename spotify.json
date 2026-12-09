@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "XOXO",
-        "artist": "SAY MY NAME",
-        "link": "https://open.spotify.com/track/3Fyh1ijemwnaWLsEO6hmD2",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b27325ea7d41f82973ac33cb3b99"
+        "name": "ILLEGAL",
+        "artist": "The Deep",
+        "link": "https://open.spotify.com/track/54ob8v8OU82r8i4wfBRRfL",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac05b1c56a4f91cd2d7eefd"
     }
 }
