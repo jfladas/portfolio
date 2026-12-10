@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "crank 2",
-        "artist": "Slayyyter",
-        "link": "https://open.spotify.com/track/7lRFSkTj5oXdDte3FOTcgD",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b"
+        "name": "ZUPERMAN",
+        "artist": "HUR+",
+        "link": "https://open.spotify.com/track/1yF87oKTGrBTYUYvTY2roj",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273d3c240b4c1b7e8239a74b7b1"
     }
 }
