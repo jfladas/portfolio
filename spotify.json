@@ -1,9 +1,9 @@
 {
-    "status": "online",
+    "status": "offline",
     "item": {
-        "name": "LA GIRLS",
-        "artist": "The Deep",
-        "link": "https://open.spotify.com/track/53bjW00E9Eh9aoCpbZ8omo",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac05b1c56a4f91cd2d7eefd"
+        "name": "TIC TIC (feat. Pabllo Vittar)",
+        "artist": "NMIXX",
+        "link": "https://open.spotify.com/track/2ZBMbueQLQZAUHio2jplVK",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2736234fb43ba0408012edf6a9a"
     }
 }
