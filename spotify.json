@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Best Believe",
-        "artist": "IRENE",
-        "link": "https://open.spotify.com/track/5nrkaejStsFr3bAyWuvdCj",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2739fb7d9bfb68f3c477ee547e1"
+        "name": "ILLEGAL",
+        "artist": "The Deep",
+        "link": "https://open.spotify.com/track/54ob8v8OU82r8i4wfBRRfL",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac05b1c56a4f91cd2d7eefd"
     }
 }
