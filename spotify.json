@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "LA GIRLS",
-        "artist": "The Deep",
-        "link": "https://open.spotify.com/track/5Fdi8hv8ddm4E3TkEMGtNg",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2733137562fcb7abec28adc2fe1"
+        "name": "ZUPERMAN",
+        "artist": "HUR+",
+        "link": "https://open.spotify.com/track/1yF87oKTGrBTYUYvTY2roj",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273d3c240b4c1b7e8239a74b7b1"
     }
 }
