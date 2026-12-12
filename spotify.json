@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Free",
-        "artist": "Red Velvet - IRENE & SEULGI",
-        "link": "https://open.spotify.com/track/1IfjXmNlgNYFrTU9CTeHWD",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2734c21a5f51946ef7784c2892e"
+        "name": "ZUPERMAN",
+        "artist": "HUR+",
+        "link": "https://open.spotify.com/track/1yF87oKTGrBTYUYvTY2roj",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273d3c240b4c1b7e8239a74b7b1"
     }
 }
