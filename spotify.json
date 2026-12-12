@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "ATE!",
-        "artist": "GPP",
-        "link": "https://open.spotify.com/track/0HdBNESSes41LPcJ6gfuty",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273cd3ce5688576d45a71b7a1df"
+        "name": "EM TIÊN (Grand Final version)",
+        "artist": "Tóc Tiên",
+        "link": "https://open.spotify.com/track/7F0QtFVWh6Fau5asLAl2jQ",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2738c7b05e8ff1f2ae36f4c688f"
     }
 }
