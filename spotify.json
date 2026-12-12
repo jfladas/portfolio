@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "ZUPERMAN",
-        "artist": "HUR+",
-        "link": "https://open.spotify.com/track/1yF87oKTGrBTYUYvTY2roj",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273d3c240b4c1b7e8239a74b7b1"
+        "name": "NOT ME",
+        "artist": "ILLIT",
+        "link": "https://open.spotify.com/track/1zEDtR1s5RwARukQ28PHvT",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2733d09075f6c7fabe9a7234cb3"
     }
 }
