@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "SUN KISS",
-        "artist": "TUIDE",
-        "link": "https://open.spotify.com/track/7Jpb9OejYYIwsBIVQwceRy",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2739ee310150eb907c28c40397a"
+        "name": "Looks Can Kill",
+        "artist": "IVE",
+        "link": "https://open.spotify.com/track/79kqYxIkS29va2I9AeL9ak",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273e9ba6f2900e344f17c05a9aa"
     }
 }
