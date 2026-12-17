@@ -1,9 +1,9 @@
 {
-    "status": "online",
+    "status": "offline",
     "item": {
-        "name": "Tippy Toes",
-        "artist": "XG",
-        "link": "https://open.spotify.com/track/1MKmSbQfJpEVnC3XfGywyF",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273a7efce1f94f7e575674c95fe"
+        "name": "Rich Man",
+        "artist": "aespa",
+        "link": "https://open.spotify.com/track/2lzb0dgTFAfrHfzlZA9Hxw",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273f26e3693011a75c41a1d9697"
     }
 }
