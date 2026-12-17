@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Shadow Play",
-        "artist": "PinkFantasy",
-        "link": "https://open.spotify.com/track/5ceb0r3tZbHTGatmKbyqPY",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273519182a3a13e5eadc8f6d257"
+        "name": "BUBBLE GUM",
+        "artist": "Kep1er",
+        "link": "https://open.spotify.com/track/3IUtLSW5FWB0K4RdkvOamG",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273f392d085bc632eba08dcfd5c"
     }
 }
