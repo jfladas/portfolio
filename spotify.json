@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Rich Man",
-        "artist": "aespa",
-        "link": "https://open.spotify.com/track/2lzb0dgTFAfrHfzlZA9Hxw",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273f26e3693011a75c41a1d9697"
+        "name": "YO-I-DON!",
+        "artist": "NCT WISH",
+        "link": "https://open.spotify.com/track/7aLKGDoX89xj6f50tWQEUf",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273fd9d4f3b2206b25dd1b130e7"
     }
 }
