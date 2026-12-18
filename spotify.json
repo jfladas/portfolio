@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Blue Dot",
-        "artist": "YOUNG POSSE",
-        "link": "https://open.spotify.com/track/3PcowXtn7A3Lh85fnJqkzg",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273a6959ac2facdaeca787faaf4"
+        "name": "24",
+        "artist": "tripleS",
+        "link": "https://open.spotify.com/track/16xTL1XLhK8fw56SHVrXzT",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273c55d34ae350a6aec5652473f"
     }
 }
