@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "SUN KISS",
-        "artist": "TUIDE",
-        "link": "https://open.spotify.com/track/7Jpb9OejYYIwsBIVQwceRy",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b2739ee310150eb907c28c40397a"
+        "name": "Moon Burn",
+        "artist": "idntt",
+        "link": "https://open.spotify.com/track/61fAGOD1qsRSRNFZk4slpN",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273e21325c92e52b499f288cbad"
     }
 }
