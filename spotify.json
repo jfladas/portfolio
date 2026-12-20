@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "WORK",
-        "artist": "Billlie",
-        "link": "https://open.spotify.com/track/6IIEwumFCSlVrna5cHW7Ac",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273ec9ffda683b158a31a83159a"
+        "name": "MEGATON BLAST",
+        "artist": "BlackY",
+        "link": "https://open.spotify.com/track/7drDDGDEAIl6X53d8N3A5C",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273973146d3a0a3fe0d41b8b0b3"
     }
 }
