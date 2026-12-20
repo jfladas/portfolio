@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Spicy - Nitepunk Remix",
-        "artist": "aespa",
-        "link": "https://open.spotify.com/track/41Kf9FQ2Dxj81cjQpEWDUJ",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273486275044f7c8c8b79f2c7fc"
+        "name": "Go Big or Go Home",
+        "artist": "ENHYPEN",
+        "link": "https://open.spotify.com/track/6IqKFke4ZhKbGYULllEezY",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2736772cf096be8acc1df092519"
     }
 }
