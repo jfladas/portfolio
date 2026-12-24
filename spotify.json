@@ -1,9 +1,9 @@
 {
-    "status": "online",
+    "status": "offline",
     "item": {
-        "name": "WAS HAST DU MIT MIR GEMACHT",
-        "artist": "Helene Fischer",
-        "link": "https://open.spotify.com/track/6NhhZcnTA8ThjUfc1BPZY7",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b27397702f483912e125848da621"
+        "name": "GingaMingaYo (the strange world)",
+        "artist": "Billlie",
+        "link": "https://open.spotify.com/track/53Wa5dwbGUT8Jcg08FYfV5",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2734859a1495ee8beb8b4c2317a"
     }
 }
