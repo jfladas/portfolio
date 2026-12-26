@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "WAS HAST DU MIT MIR GEMACHT",
-        "artist": "Helene Fischer",
-        "link": "https://open.spotify.com/track/6NhhZcnTA8ThjUfc1BPZY7",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b27397702f483912e125848da621"
+        "name": "Sorry Not Sorry",
+        "artist": "AMPERS&ONE",
+        "link": "https://open.spotify.com/track/1ts9hLX1Ge5wCB1eLRy5eB",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2735fb049f5415f4228a9739ada"
     }
 }
