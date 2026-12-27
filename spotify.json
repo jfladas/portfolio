@@ -1,9 +1,9 @@
 {
-    "status": "online",
+    "status": "offline",
     "item": {
-        "name": "Angel Bite",
-        "artist": "TOMORROW X TOGETHER",
-        "link": "https://open.spotify.com/track/7IxaMPg9lL86fszI8oHZgr",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b27367b72d1c87bf48fbad23704b"
+        "name": "Looks Can Kill",
+        "artist": "IVE",
+        "link": "https://open.spotify.com/track/79kqYxIkS29va2I9AeL9ak",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273e9ba6f2900e344f17c05a9aa"
     }
 }
