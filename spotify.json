@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "Stuck",
-        "artist": "82MAJOR",
-        "link": "https://open.spotify.com/track/1opdEnVoRU71lZHyjgNMGJ",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273a4f2f1d05250cbea88186db7"
+        "name": "Sorry Not Sorry",
+        "artist": "AMPERS&ONE",
+        "link": "https://open.spotify.com/track/1ts9hLX1Ge5wCB1eLRy5eB",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b2735fb049f5415f4228a9739ada"
     }
 }
