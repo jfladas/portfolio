@@ -1,9 +1,9 @@
 {
-    "status": "offline",
+    "status": "online",
     "item": {
-        "name": "So What",
-        "artist": "LOONA",
-        "link": "https://open.spotify.com/track/6iHGN7PZS1GnYtjZqMxyXK",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b27303dcc0a5b3b28678d3c4c2a8"
+        "name": "딸기게임 (Strawberry Cheesegame)",
+        "artist": "KiiiKiii",
+        "link": "https://open.spotify.com/track/3bwIZ1JeL6Atyk9seFX0RY",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273c3dd036f5347c5fc6639814f"
     }
 }
