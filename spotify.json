@@ -1,9 +1,9 @@
 {
-    "status": "online",
+    "status": "offline",
     "item": {
-        "name": "ATTITUDE",
-        "artist": "IVE",
-        "link": "https://open.spotify.com/track/49oOgXKqm6xTavBtekzVHg",
-        "album_art": "https://i.scdn.co/image/ab67616d0000b273487f90022857e485ecc685eb"
+        "name": "Hyper Crush",
+        "artist": "ARTMS",
+        "link": "https://open.spotify.com/track/3J42CAxhwsKP0MGI1E1QjM",
+        "album_art": "https://i.scdn.co/image/ab67616d0000b273c8ab3416a9421cdaa96dc0ee"
     }
 }
